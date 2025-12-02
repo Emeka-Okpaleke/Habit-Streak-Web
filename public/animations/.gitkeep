@@ -1,0 +1,10 @@
+# Copy Lottie animation files from the expo project here:
+# - splash.json
+# - success.json
+# - work.json
+# - Freelancer working.json
+# - Books.json
+# - Yoga Se Hi hoga.json
+# 
+# Command to copy:
+# copy ..\expo-habit-streak\assets\animations\*.json public\animations\
