@@ -15,7 +15,7 @@ export default function History() {
 
   // Get all check-in dates
   const allHistory = Object.values(habitProgress).flatMap((p) => p.history);
-  const uniqueDates = [...new Set(allHistory)];
+  const uniqueDates = Array.from(new Set(allHistory));
   const totalCheckIns = allHistory.length;
   const highestStreak = getHighestStreak();
   const currentStreak = getTotalStreak();
